@@ -1,0 +1,27 @@
+Variables:
+
+-> One can visualize a variable as a container.
+-> As the name indicates, its value can change during the program execution.
+-> In python, everything is an object. Therefore, a variable is also an object.
+-> Thus, the rules for forming a variable are the same as an identifiers.
+
+1. A variable can be of any length.
+2. variable names are case sensitive.
+3. It should start with a character and follow by a character, digit, or underscore.
+4. Spaces, dashes, punctuations, and quatations are allowed.
+5. Keywords are not be allowed.
+
+--> Camel case: variable do not end with capital letters, the capital letter only at the start of the second word, not dot, underscore, numbers, or any special characters. EG: CompoundInterest
+--> Snake case: where Variables are all lowercase but determined by an underscore. Use underscore between the words instead of space. When all uppercase latter are used, it is called as screaming snake case. EG: Compound_Interest
+--> Pascal's case: is a Compund word that uses capital words to define words in the compund words. The first letter is an uppercase-capital letter to delineate as words.
+--> The variables starts with a double underscore and end with a double underscore are called dunder variables that are reserved by python.
+
+Assignment Statement:
+
+-> One of the most critical statement in Python is the Assignment statement.
+-> Syntax:
+        <variable> = <expression>
+-> An alternative form of an assignment statement is to assign several values simultaneously.
+-> Syntax:
+        <var1>,<var2>,<var3> = <expr1>,<expr2>,<expr3>
+
