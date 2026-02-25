@@ -1,0 +1,25 @@
+Integers:
+
+-> Integer Data can be decimal, octal or hexadecimal. 
+-> Octal integer use digit 0 (Zero) followed by letter 'o' to denote octal digits.
+-> Hexadecimal integer use 0X (Zero and either uppercase or lowercase X) and L (only upper case) to denote long integer.
+-> EG: 
+      102, 4567, 567       # Decimal integers
+      0o102, 0o876, 0o432  # Octal integers
+      0X102, 0X876, 0X432  # Hexadecimal integers
+      34L, 523L            # Long decimal integers
+
+Float:
+
+-> A floating point data is represented by a sequence of decimal digits that includes a decimal point.
+-> An Exponent data contains decimal digit part, decimal point, exponent part followed by one or more digits.
+-> EG:
+      123.34, 456.23, 156.23  # Floating point data
+      12.E04, 24.e04          # Exponent data
+
+Complex:
+
+-> Complex number is made up of two floating point values, one each for the real and imaginary parts.
+-> EG:
+      >>> complex(3,4)
+      (3+4j)
