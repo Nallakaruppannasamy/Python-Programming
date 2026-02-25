@@ -1,0 +1,11 @@
+SOURCE CHARACTER:
+-> Alphabets uppercase (A-Z) and lowercase (a-z) and underscore (-).
+-> Special characters (+,-,*,/,^,~,%,!,&,|,(),{},[],?,;,:,\) and blank(' ').
+
+--> The token is the smallest lexical unit in a program. The types of tokens are listed below:
+1. Identifiers.
+2. Keywords. 
+3. Literals.
+4. Puntuations.
+
+--> Tokens are seperated by a space, tab, or carriage return which are collectively known as whitespaces.

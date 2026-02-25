@@ -1,0 +1,27 @@
+Literals:
+
+-> Constants or constant values are the other names for lliterals.
+-> Literals is one way of specifying data value.
+-> These will be the values that never modify while program is executing.
+-> Literals in python are numbers, text, or other data types that depict values stored in variables. 
+-> Three types of Literals are:
+            1. string lliterals.
+            2. Numerical literals.
+            3. Boolean literals.
+
+1. String literals:
+
+-> A set of characters are called strings.
+-> Strings are composed using single, double and triple quotes. 
+-> Spaces, special charcters, keywords placed inside the quotes are treated as literals.
+
+2. Numerical literals:
+
+-> Python supports three types of numeric literals: int, float, complex.
+-> Integers are whole numbers without any decimalpoint like 25, 36, 1487.
+-> Floating point numbers are fractional numbers with decimal points such as 12.3, 45.67.
+->The complex numbers have real and imaginary parts such as 4+32j.
+
+3. Boolean literals:
+
+-> Boolean literals are True and False which corresponds to binary 1 and 0 respectively.

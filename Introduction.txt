@@ -1,1 +1,16 @@
-Basic of python
+-> its created by Guido Van Rossum.
+-> Every python program is set of statements that are executed one by one.
+-> A python is called as Script.
+
+Indentation:
+-> It refers to whitespaces. It is more important in python. Leaving unneccessary indentation leads to errors.
+-> Python program is a set of statements called a block.
+-> In python there is no curly braces. Instead, python uses indentation to specify a block.
+
+Comments:
+-> Comments are helpful to explain code and context.
+-> Comments improves readability by explaining the logic of a code.
+-> Python provides a single option to give comments using the pound sign (#).
+-> This sign is also known as the ORTOTHROPE or HASH SYMBOL.
+-> Placing # at the beginning of a line makes the entire line a comment.
+-> Another way to emulate multiline comments is to use multiline strings. This multiline is done by using a triple quotation mark.

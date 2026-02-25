@@ -1,0 +1,14 @@
+Identifiers:
+
+-> Identifiers are the names that represents programmable entity in Python.
+-> Consider i=0, here the value 0 is assigned to the variable i.
+-> A variable is a named memory location where values are stored.
+-> In python, all variables, objects, and functions are given a name. These names are called identifiers.
+-> Certain rules for the identifiers are given below.
+
+1. Every identifier must start with a letter or underscore.
+2. The letter or underscore can be followed by any sequences of letter, digits, or underscores.
+3. Identifiers cannot have a space.
+4. Identifiers are space sensitive.
+
+-> The programmer can choose any names, but it is desirable to have self-explanatory meaningful names.
