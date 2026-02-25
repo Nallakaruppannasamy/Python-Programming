@@ -1,0 +1,6 @@
+None:
+
+-> None is a special data type that indicates that there is a no value. In all other programming language, it is called Null.
+-> EG:
+      >>> type(None)
+      <class 'NoneType'>
