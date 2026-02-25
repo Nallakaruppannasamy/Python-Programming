@@ -1,0 +1,12 @@
+Boolean:
+
+-> A Boolean data can have any of the two values: True or False. It can be representedas 1 and 0.
+-> A Boolean value has a data type called bool.
+-> EG:
+      >>> time_up = True
+      >>> time_up
+      True
+      >>> bool(1)
+      True
+      >>> bool(0)
+      False
